@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Schreiben",
+      "lock": "2. Verschlüsseln",
+      "saveKey": "3. Schlüssel speichern"
+    },
+    "placeholder": "Geben Sie hier Ihre geheime Nachricht ein...",
+    "lockDuration": "Sperrfrist",
+    "presets": "Presets",
+    "custom": "Datum",
+    "timeOptions": {
+      "1h": "1 Stunde",
+      "1d": "1 Tag",
+      "1w": "1 Woche",
+      "1m": "1 Monat",
+      "1y": "1 Jahr",
+      "5y": "5 Jahre",
+      "10y": "10 Jahre"
+    },
+    "unlockableOn": "Nachricht wird entsperrt am",
+    "encryptButton": "Nachricht verschlüsseln",
+    "encrypting": "Verschlüssele..."
+  },
+  "payloadGenerated": {
+    "title": "Nachricht verschlüsselt",
+    "unlockDate": "Entsperrdatum",
+    "encryption": "Verschlüsselung",
+    "sealedLink": "Versiegelter Link",
+    "containsEncrypted": "(Enthält verschlüsselte Nachricht)",
+    "copyLink": "Link kopieren",
+    "copied": "Kopiert!",
+    "shareLink": "Link teilen",
+    "shared": "Geteilt!",
+    "shareText": "Diese Nachricht wird entsperrt am",
+    "warningDoNotClose": "Schließen Sie diesen Tab noch nicht.",
+    "warningMessage": "Dieser Schlüssel wird in Ihrem Browser generiert. Wir haben keine Kopie. Wenn Sie dieses Bild oder diesen Text verlieren, ist Ihre Nachricht für immer verloren.",
+    "createNew": "Neue Nachricht erstellen"
+  },
+  "decrypting": {
+    "vaultSealed": "Tresor versiegelt",
+    "accessGranted": "Zugriff gewährt",
+    "decrypting": "Entschlüssele...",
+    "decryptionSuccessful": "Entschlüsselung erfolgreich",
+    "decryptionFailed": "Entschlüsselung fehlgeschlagen",
+    "initializing": "Initialisiere...",
+    "revealMessage": "Nachricht anzeigen",
+    "copyText": "Text kopieren",
+    "copied": "Kopiert!",
+    "target": "Ziel",
+    "createYourOwn": "Erstellen Sie Ihre eigene Nachricht",
+    "invalidUrl": "Ungültiges verschlüsseltes Payload-URL-Format"
+  },
+  "vaultLocked": {
+    "unlocks": "Entsperrt am",
+    "years": "Jahre",
+    "days": "Tage",
+    "hours": "Std",
+    "minutes": "Min",
+    "seconds": "Sek",
+    "lockedMessage": "Diese Nachricht ist kryptographisch verschlüsselt. Der Server kann sie erst entschlüsseln, wenn die Zielzeit erreicht ist. Bitte kommen Sie später zurück.",
+    "tryUnlock": "Jetzt entsperren versuchen",
+    "addToCalendar": "Zum Kalender hinzufügen",
+    "calendarTitle": "TellYouLater Nachricht entsperren",
+    "calendarDetails": "Ihre zeitlich verschlüsselte Nachricht wird verfügbar sein am"
+  },
+  "customTimeSelector": {
+    "year": "Jahr",
+    "month": "Monat",
+    "day": "Tag",
+    "time": "Uhrzeit",
+    "newYearsEve": "Silvester",
+    "midnight": "Mitternacht",
+    "noon": "Mittag"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Nachricht entsperren",
+    "titleCreate": "TellYouLater — Zeitverschlüsselte Nachrichten"
+  },
+  "common": {
+    "error": "Ein Fehler ist aufgetreten"
+  }
+}

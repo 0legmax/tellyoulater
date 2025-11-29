@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. 書く",
+      "lock": "2. ロック",
+      "saveKey": "3. 鍵を保存"
+    },
+    "placeholder": "秘密のメッセージをここに入力してください...",
+    "lockDuration": "ロック期間",
+    "presets": "プリセット",
+    "custom": "日付",
+    "timeOptions": {
+      "1h": "1時間",
+      "1d": "1日",
+      "1w": "1週間",
+      "1m": "1ヶ月",
+      "1y": "1年",
+      "5y": "5年",
+      "10y": "10年"
+    },
+    "unlockableOn": "メッセージは次の日時に開封可能になります",
+    "encryptButton": "メッセージを暗号化",
+    "encrypting": "暗号化中..."
+  },
+  "payloadGenerated": {
+    "title": "メッセージをロックしました",
+    "unlockDate": "開封日時",
+    "encryption": "暗号化",
+    "sealedLink": "封印されたリンク",
+    "containsEncrypted": "(暗号化されたメッセージを含む)",
+    "copyLink": "リンクをコピー",
+    "copied": "コピーしました！",
+    "shareLink": "リンクを共有",
+    "shared": "共有しました！",
+    "shareText": "このメッセージは次の日時に開封されます",
+    "warningDoNotClose": "このタブをまだ閉じないでください。",
+    "warningMessage": "この鍵はブラウザで生成されました。私たちはコピーを持っていません。この画像またはテキストを失うと、メッセージは永久に失われます。",
+    "createNew": "新しいメッセージを作成"
+  },
+  "decrypting": {
+    "vaultSealed": "金庫は封印されています",
+    "accessGranted": "アクセスが許可されました",
+    "decrypting": "復号化中...",
+    "decryptionSuccessful": "復号化に成功しました",
+    "decryptionFailed": "復号化に失敗しました",
+    "initializing": "初期化中...",
+    "revealMessage": "メッセージを表示",
+    "copyText": "テキストをコピー",
+    "copied": "コピーしました！",
+    "target": "目標",
+    "createYourOwn": "自分のメッセージを作成",
+    "invalidUrl": "無効な暗号化ペイロードURL形式"
+  },
+  "vaultLocked": {
+    "unlocks": "開封まで",
+    "years": "年",
+    "days": "日",
+    "hours": "時間",
+    "minutes": "分",
+    "seconds": "秒",
+    "lockedMessage": "このメッセージは暗号学的にロックされています。目標時刻に達するまで、サーバーは復号化できません。後ほどお戻りください。",
+    "tryUnlock": "今すぐ開封を試す",
+    "addToCalendar": "カレンダーに追加",
+    "calendarTitle": "TellYouLaterメッセージ開封",
+    "calendarDetails": "タイムロックされたメッセージは次の日時に利用可能になります"
+  },
+  "customTimeSelector": {
+    "year": "年",
+    "month": "月",
+    "day": "日",
+    "time": "時刻",
+    "newYearsEve": "大晦日",
+    "midnight": "真夜中",
+    "noon": "正午"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — メッセージを開封",
+    "titleCreate": "TellYouLater — タイムロックメッセージ"
+  },
+  "common": {
+    "error": "エラーが発生しました"
+  }
+}

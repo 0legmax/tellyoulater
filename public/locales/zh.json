@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. 编写",
+      "lock": "2. 锁定",
+      "saveKey": "3. 保存密钥"
+    },
+    "placeholder": "在此输入您的秘密消息...",
+    "lockDuration": "锁定时长",
+    "presets": "预设",
+    "custom": "日期",
+    "timeOptions": {
+      "1h": "1小时",
+      "1d": "1天",
+      "1w": "1周",
+      "1m": "1个月",
+      "1y": "1年",
+      "5y": "5年",
+      "10y": "10年"
+    },
+    "unlockableOn": "消息将于以下时间解锁",
+    "encryptButton": "加密消息",
+    "encrypting": "加密中..."
+  },
+  "payloadGenerated": {
+    "title": "消息已锁定",
+    "unlockDate": "解锁日期",
+    "encryption": "加密",
+    "sealedLink": "密封链接",
+    "containsEncrypted": "(包含加密消息)",
+    "copyLink": "复制链接",
+    "copied": "已复制！",
+    "shareLink": "分享链接",
+    "shared": "已分享！",
+    "shareText": "此消息将于以下时间解锁",
+    "warningDoNotClose": "请勿关闭此标签页。",
+    "warningMessage": "此密钥在您的浏览器中生成。我们没有备份。如果您丢失此图片或文本，您的消息将永久丢失。",
+    "createNew": "创建新消息"
+  },
+  "decrypting": {
+    "vaultSealed": "保险库已密封",
+    "accessGranted": "已授予访问权限",
+    "decrypting": "解密中...",
+    "decryptionSuccessful": "解密成功",
+    "decryptionFailed": "解密失败",
+    "initializing": "初始化中...",
+    "revealMessage": "显示消息",
+    "copyText": "复制文本",
+    "copied": "已复制！",
+    "target": "目标",
+    "createYourOwn": "创建您自己的消息",
+    "invalidUrl": "无效的加密负载URL格式"
+  },
+  "vaultLocked": {
+    "unlocks": "解锁时间",
+    "years": "年",
+    "days": "天",
+    "hours": "小时",
+    "minutes": "分钟",
+    "seconds": "秒",
+    "lockedMessage": "此消息已加密锁定。在达到目标时间之前，服务器无法解密。请稍后返回。",
+    "tryUnlock": "立即尝试解锁",
+    "addToCalendar": "添加到日历",
+    "calendarTitle": "TellYouLater 消息解锁",
+    "calendarDetails": "您的时间锁定消息将于以下时间可用"
+  },
+  "customTimeSelector": {
+    "year": "年",
+    "month": "月",
+    "day": "日",
+    "time": "时间",
+    "newYearsEve": "除夕",
+    "midnight": "午夜",
+    "noon": "正午"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — 解锁消息",
+    "titleCreate": "TellYouLater — 时间锁定消息"
+  },
+  "common": {
+    "error": "发生错误"
+  }
+}

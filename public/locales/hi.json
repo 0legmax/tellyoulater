@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. लिखें",
+      "lock": "2. लॉक करें",
+      "saveKey": "3. कुंजी सहेजें"
+    },
+    "placeholder": "अपना गुप्त संदेश यहाँ लिखें...",
+    "lockDuration": "लॉक अवधि",
+    "presets": "प्रीसेट",
+    "custom": "तिथि",
+    "timeOptions": {
+      "1h": "1 घंटा",
+      "1d": "1 दिन",
+      "1w": "1 सप्ताह",
+      "1m": "1 महीना",
+      "1y": "1 वर्ष",
+      "5y": "5 वर्ष",
+      "10y": "10 वर्ष"
+    },
+    "unlockableOn": "संदेश इस तिथि पर अनलॉक होगा",
+    "encryptButton": "संदेश एन्क्रिप्ट करें",
+    "encrypting": "एन्क्रिप्ट हो रहा है..."
+  },
+  "payloadGenerated": {
+    "title": "संदेश लॉक हो गया",
+    "unlockDate": "अनलॉक तिथि",
+    "encryption": "एन्क्रिप्शन",
+    "sealedLink": "सीलबंद लिंक",
+    "containsEncrypted": "(एन्क्रिप्टेड संदेश शामिल है)",
+    "copyLink": "लिंक कॉपी करें",
+    "copied": "कॉपी हो गया!",
+    "shareLink": "लिंक शेयर करें",
+    "shared": "शेयर हो गया!",
+    "shareText": "यह संदेश इस तिथि पर अनलॉक होगा",
+    "warningDoNotClose": "अभी इस टैब को बंद न करें।",
+    "warningMessage": "यह कुंजी आपके ब्राउज़र में बनाई गई है। हमारे पास इसकी कोई प्रति नहीं है। यदि आप इस छवि या टेक्स्ट को खो देते हैं, तो आपका संदेश हमेशा के लिए खो जाएगा।",
+    "createNew": "नया संदेश बनाएँ"
+  },
+  "decrypting": {
+    "vaultSealed": "वॉल्ट सीलबंद है",
+    "accessGranted": "पहुँच स्वीकृत",
+    "decrypting": "डिक्रिप्ट हो रहा है...",
+    "decryptionSuccessful": "डिक्रिप्शन सफल",
+    "decryptionFailed": "डिक्रिप्शन विफल",
+    "initializing": "आरंभ हो रहा है...",
+    "revealMessage": "संदेश प्रकट करें",
+    "copyText": "टेक्स्ट कॉपी करें",
+    "copied": "कॉपी हो गया!",
+    "target": "लक्ष्य",
+    "createYourOwn": "अपना संदेश बनाएँ",
+    "invalidUrl": "अमान्य एन्क्रिप्टेड पेलोड URL प्रारूप"
+  },
+  "vaultLocked": {
+    "unlocks": "अनलॉक होगा",
+    "years": "वर्ष",
+    "days": "दिन",
+    "hours": "घंटे",
+    "minutes": "मिनट",
+    "seconds": "सेकंड",
+    "lockedMessage": "यह संदेश क्रिप्टोग्राफिक रूप से लॉक है। सर्वर इसे लक्ष्य समय तक डिक्रिप्ट नहीं कर सकता। कृपया बाद में वापस आएं।",
+    "tryUnlock": "अभी अनलॉक करने का प्रयास करें",
+    "addToCalendar": "कैलेंडर में जोड़ें",
+    "calendarTitle": "TellYouLater संदेश अनलॉक",
+    "calendarDetails": "आपका टाइम-लॉक्ड संदेश इस तिथि पर उपलब्ध होगा"
+  },
+  "customTimeSelector": {
+    "year": "वर्ष",
+    "month": "महीना",
+    "day": "दिन",
+    "time": "समय",
+    "newYearsEve": "नव वर्ष की पूर्व संध्या",
+    "midnight": "मध्यरात्रि",
+    "noon": "दोपहर"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — संदेश अनलॉक करें",
+    "titleCreate": "TellYouLater — टाइम-लॉक्ड संदेश"
+  },
+  "common": {
+    "error": "एक त्रुटि हुई"
+  }
+}

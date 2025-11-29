@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Scrivi",
+      "lock": "2. Blocca",
+      "saveKey": "3. Salva Chiave"
+    },
+    "placeholder": "Scrivi qui il tuo messaggio segreto...",
+    "lockDuration": "Durata del Blocco",
+    "presets": "Rapidi",
+    "custom": "Data",
+    "timeOptions": {
+      "1h": "1 Ora",
+      "1d": "1 Giorno",
+      "1w": "1 Settimana",
+      "1m": "1 Mese",
+      "1y": "1 Anno",
+      "5y": "5 Anni",
+      "10y": "10 Anni"
+    },
+    "unlockableOn": "Il messaggio sarà sbloccabile il",
+    "encryptButton": "Cripta messaggio",
+    "encrypting": "Crittografia in corso..."
+  },
+  "payloadGenerated": {
+    "title": "Messaggio Bloccato",
+    "unlockDate": "Data di Sblocco",
+    "encryption": "Crittografia",
+    "sealedLink": "Link Sigillato",
+    "containsEncrypted": "(Contiene Messaggio Crittografato)",
+    "copyLink": "Copia Link",
+    "copied": "Copiato!",
+    "shareLink": "Condividi Link",
+    "shared": "Condiviso!",
+    "shareText": "Questo messaggio si sbloccherà il",
+    "warningDoNotClose": "Non chiudere ancora questa scheda.",
+    "warningMessage": "Questa chiave è generata nel tuo browser. Non ne abbiamo una copia. Se perdi questa immagine o questo testo, il tuo messaggio sarà perso per sempre.",
+    "createNew": "Crea Nuovo Messaggio"
+  },
+  "decrypting": {
+    "vaultSealed": "Cassaforte Sigillata",
+    "accessGranted": "Accesso Consentito",
+    "decrypting": "Decrittazione in corso...",
+    "decryptionSuccessful": "Decrittazione Riuscita",
+    "decryptionFailed": "Decrittazione Fallita",
+    "initializing": "Inizializzazione...",
+    "revealMessage": "Rivela Messaggio",
+    "copyText": "Copia Testo",
+    "copied": "Copiato!",
+    "target": "Obiettivo",
+    "createYourOwn": "Crea il tuo messaggio",
+    "invalidUrl": "Formato URL del payload crittografato non valido"
+  },
+  "vaultLocked": {
+    "unlocks": "Si Sblocca",
+    "years": "Anni",
+    "days": "Giorni",
+    "hours": "Ore",
+    "minutes": "Min",
+    "seconds": "Sec",
+    "lockedMessage": "Questo messaggio è bloccato crittograficamente. Il server non può decrittarlo fino al raggiungimento dell'orario stabilito. Si prega di tornare più tardi.",
+    "tryUnlock": "Prova a Sbloccare Ora",
+    "addToCalendar": "Aggiungi al Calendario",
+    "calendarTitle": "Sblocco Messaggio TellYouLater",
+    "calendarDetails": "Il tuo messaggio bloccato nel tempo sarà disponibile il"
+  },
+  "customTimeSelector": {
+    "year": "Anno",
+    "month": "Mese",
+    "day": "Giorno",
+    "time": "Ora",
+    "newYearsEve": "Vigilia di Capodanno",
+    "midnight": "Mezzanotte",
+    "noon": "Mezzogiorno"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Sblocca Messaggio",
+    "titleCreate": "TellYouLater — Messaggi Bloccati nel Tempo"
+  },
+  "common": {
+    "error": "Si è verificato un errore"
+  }
+}

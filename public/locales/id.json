@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Tulis",
+      "lock": "2. Kunci",
+      "saveKey": "3. Simpan Kunci"
+    },
+    "placeholder": "Ketik pesan rahasia Anda di sini...",
+    "lockDuration": "Durasi Kunci",
+    "presets": "Preset",
+    "custom": "Tanggal",
+    "timeOptions": {
+      "1h": "1 Jam",
+      "1d": "1 Hari",
+      "1w": "1 Minggu",
+      "1m": "1 Bulan",
+      "1y": "1 Tahun",
+      "5y": "5 Tahun",
+      "10y": "10 Tahun"
+    },
+    "unlockableOn": "Pesan akan dapat dibuka pada",
+    "encryptButton": "Enkripsi Pesan",
+    "encrypting": "Mengenkripsi..."
+  },
+  "payloadGenerated": {
+    "title": "Pesan Terkunci",
+    "unlockDate": "Tanggal Buka Kunci",
+    "encryption": "Enkripsi",
+    "sealedLink": "Tautan Tersegel",
+    "containsEncrypted": "(Berisi Pesan Terenkripsi)",
+    "copyLink": "Salin Tautan",
+    "copied": "Tersalin!",
+    "shareLink": "Bagikan Tautan",
+    "shared": "Dibagikan!",
+    "shareText": "Pesan ini akan terbuka pada",
+    "warningDoNotClose": "Jangan tutup tab ini dulu.",
+    "warningMessage": "Kunci ini dibuat di browser Anda. Kami tidak memiliki salinannya. Jika Anda kehilangan gambar atau teks ini, pesan Anda akan hilang selamanya.",
+    "createNew": "Buat Pesan Baru"
+  },
+  "decrypting": {
+    "vaultSealed": "Brankas Tersegel",
+    "accessGranted": "Akses Diberikan",
+    "decrypting": "Mendekripsi...",
+    "decryptionSuccessful": "Dekripsi Berhasil",
+    "decryptionFailed": "Dekripsi Gagal",
+    "initializing": "Menginisialisasi...",
+    "revealMessage": "Tampilkan Pesan",
+    "copyText": "Salin Teks",
+    "copied": "Tersalin!",
+    "target": "Target",
+    "createYourOwn": "Buat pesan Anda sendiri",
+    "invalidUrl": "Format URL payload terenkripsi tidak valid"
+  },
+  "vaultLocked": {
+    "unlocks": "Terbuka",
+    "years": "Tahun",
+    "days": "Hari",
+    "hours": "Jam",
+    "minutes": "Menit",
+    "seconds": "Detik",
+    "lockedMessage": "Pesan ini terkunci secara kriptografis. Server tidak dapat mendekripsinya sampai waktu target tercapai. Silakan kembali lagi nanti.",
+    "tryUnlock": "Coba Buka Sekarang",
+    "addToCalendar": "Tambahkan ke Kalender",
+    "calendarTitle": "Buka Kunci Pesan TellYouLater",
+    "calendarDetails": "Pesan terkunci waktu Anda akan tersedia pada"
+  },
+  "customTimeSelector": {
+    "year": "Tahun",
+    "month": "Bulan",
+    "day": "Hari",
+    "time": "Waktu",
+    "newYearsEve": "Malam Tahun Baru",
+    "midnight": "Tengah Malam",
+    "noon": "Tengah Hari"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Buka Kunci Pesan",
+    "titleCreate": "TellYouLater — Pesan Terkunci Waktu"
+  },
+  "common": {
+    "error": "Terjadi kesalahan"
+  }
+}

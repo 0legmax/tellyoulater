@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Escrever",
+      "lock": "2. Bloquear",
+      "saveKey": "3. Guardar Chave"
+    },
+    "placeholder": "Digite sua mensagem secreta aqui...",
+    "lockDuration": "Duração do Bloqueio",
+    "presets": "Rápido",
+    "custom": "Data",
+    "timeOptions": {
+      "1h": "1 Hora",
+      "1d": "1 Dia",
+      "1w": "1 Semana",
+      "1m": "1 Mês",
+      "1y": "1 Ano",
+      "5y": "5 Anos",
+      "10y": "10 Anos"
+    },
+    "unlockableOn": "A mensagem será desbloqueável em",
+    "encryptButton": "Encriptar mensagem",
+    "encrypting": "Encriptando..."
+  },
+  "payloadGenerated": {
+    "title": "Mensagem Bloqueada",
+    "unlockDate": "Data de Desbloqueio",
+    "encryption": "Encriptação",
+    "sealedLink": "Link Selado",
+    "containsEncrypted": "(Contém Mensagem Encriptada)",
+    "copyLink": "Copiar Link",
+    "copied": "Copiado!",
+    "shareLink": "Partilhar Link",
+    "shared": "Partilhado!",
+    "shareText": "Esta mensagem será desbloqueada em",
+    "warningDoNotClose": "Não feche esta aba ainda.",
+    "warningMessage": "Esta chave é gerada no seu navegador. Não temos uma cópia. Se perder esta imagem ou texto, sua mensagem será perdida para sempre.",
+    "createNew": "Criar Nova Mensagem"
+  },
+  "decrypting": {
+    "vaultSealed": "Cofre Selado",
+    "accessGranted": "Acesso Concedido",
+    "decrypting": "Desencriptando...",
+    "decryptionSuccessful": "Desencriptação Bem-Sucedida",
+    "decryptionFailed": "Falha na Desencriptação",
+    "initializing": "Inicializando...",
+    "revealMessage": "Revelar Mensagem",
+    "copyText": "Copiar Texto",
+    "copied": "Copiado!",
+    "target": "Alvo",
+    "createYourOwn": "Crie sua própria mensagem",
+    "invalidUrl": "Formato de URL de payload encriptado inválido"
+  },
+  "vaultLocked": {
+    "unlocks": "Desbloqueia",
+    "years": "Anos",
+    "days": "Dias",
+    "hours": "Horas",
+    "minutes": "Min",
+    "seconds": "Seg",
+    "lockedMessage": "Esta mensagem está criptograficamente bloqueada. O servidor não pode desencriptá-la até que o tempo alvo seja atingido. Por favor, volte mais tarde.",
+    "tryUnlock": "Tentar Desbloquear Agora",
+    "addToCalendar": "Adicionar ao Calendário",
+    "calendarTitle": "Desbloqueio de Mensagem TellYouLater",
+    "calendarDetails": "Sua mensagem com bloqueio temporal estará disponível em"
+  },
+  "customTimeSelector": {
+    "year": "Ano",
+    "month": "Mês",
+    "day": "Dia",
+    "time": "Hora",
+    "newYearsEve": "Véspera de Ano Novo",
+    "midnight": "Meia-noite",
+    "noon": "Meio-dia"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Desbloquear Mensagem",
+    "titleCreate": "TellYouLater — Mensagens com Bloqueio Temporal"
+  },
+  "common": {
+    "error": "Ocorreu um erro"
+  }
+}

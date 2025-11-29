@@ -1,0 +1,85 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Write",
+      "lock": "2. Lock",
+      "saveKey": "3. Save Key"
+    },
+    "placeholder": "Type your secret message here...",
+    "lockDuration": "Lock Duration",
+    "presets": "Presets",
+    "custom": "Date",
+    "timeOptions": {
+      "1h": "1 Hour",
+      "1d": "1 Day",
+      "1w": "1 Week",
+      "1m": "1 Month",
+      "1y": "1 Year",
+      "5y": "5 Years",
+      "10y": "10 Years"
+    },
+    "unlockableOn": "Message will be unlockable on",
+    "encryptButton": "Encrypt Message",
+    "encrypting": "Encrypting..."
+  },
+  "payloadGenerated": {
+    "title": "Message Locked",
+    "unlockDate": "Unlock Date",
+    "encryption": "Encryption",
+    "sealedLink": "Sealed Link",
+    "containsEncrypted": "(Contains Encrypted Message)",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "shareLink": "Share Link",
+    "shared": "Shared!",
+    "shareText": "This message will unlock on",
+    "warningDoNotClose": "Do not close this tab yet.",
+    "warningMessage": "This key is generated in your browser. We do not have a copy. If you lose this image or text, your message is lost forever.",
+    "createNew": "Create New Message"
+  },
+  "decrypting": {
+    "vaultSealed": "Vault Sealed",
+    "accessGranted": "Access Granted",
+    "decrypting": "Decrypting...",
+    "decryptionSuccessful": "Decryption Successful",
+    "decryptionFailed": "Decryption Failed",
+    "initializing": "Initializing...",
+    "revealMessage": "Reveal Message",
+    "copyText": "Copy Text",
+    "copied": "Copied!",
+    "target": "Target",
+    "createYourOwn": "Create your own message",
+    "invalidUrl": "Invalid encrypted payload URL format"
+  },
+  "vaultLocked": {
+    "unlocks": "Unlocks",
+    "years": "Years",
+    "days": "Days",
+    "hours": "Hrs",
+    "minutes": "Min",
+    "seconds": "Sec",
+    "lockedMessage": "This message is cryptographically locked. The server cannot decrypt it until the target time is reached. Please return later.",
+    "tryUnlock": "Try Unlock Now",
+    "addToCalendar": "Add to Calendar",
+    "calendarTitle": "TellYouLater Message Unlock",
+    "calendarDetails": "Your time-locked message will be available on"
+  },
+  "customTimeSelector": {
+    "year": "Year",
+    "month": "Month",
+    "day": "Day",
+    "hour": "Hour",
+    "minute": "Minute",
+    "time": "Time",
+    "newYearsEve": "New Year's Eve",
+    "midnight": "Midnight",
+    "noon": "Noon"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Unlock Message",
+    "titleCreate": "TellYouLater — Time-Locked Messages"
+  },
+  "common": {
+    "error": "An error occurred"
+  }
+}

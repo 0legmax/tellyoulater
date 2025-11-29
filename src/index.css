@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-vault-bg: #0F172A;
+  --color-vault-surface: #1E293B;
+  --color-vault-primary: #6366F1;
+  --color-vault-accent: #F43F5E;
+  --color-vault-text-main: #F8FAFC;
+  --color-vault-text-muted: #94A3B8;
+  --color-vault-border: #334155;
+
+  --animate-vault-pulse: vault-pulse 3s ease-in-out infinite;
+}
+
+@keyframes vault-pulse {
+  0% { 
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); 
+  }
+  70% { 
+    box-shadow: 0 0 0 15px rgba(245, 158, 11, 0); 
+  }
+  100% { 
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); 
+  }
+}
+
+html {
+  background-color: #0F172A;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar styling to match dark theme */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #475569 #1E293B;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}

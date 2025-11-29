@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "١. اكتب",
+      "lock": "٢. قفل",
+      "saveKey": "٣. احفظ المفتاح"
+    },
+    "placeholder": "اكتب رسالتك السرية هنا...",
+    "lockDuration": "مدة القفل",
+    "presets": "إعدادات مسبقة",
+    "custom": "تاريخ",
+    "timeOptions": {
+      "1h": "١ ساعة",
+      "1d": "١ يوم",
+      "1w": "١ أسبوع",
+      "1m": "١ شهر",
+      "1y": "١ سنة",
+      "5y": "٥ سنوات",
+      "10y": "١٠ سنوات"
+    },
+    "unlockableOn": "ستكون الرسالة قابلة للفتح في",
+    "encryptButton": "تشفير الرسالة",
+    "encrypting": "جارٍ التشفير..."
+  },
+  "payloadGenerated": {
+    "title": "الرسالة مقفلة",
+    "unlockDate": "تاريخ الفتح",
+    "encryption": "التشفير",
+    "sealedLink": "الرابط المختوم",
+    "containsEncrypted": "(يحتوي على رسالة مشفرة)",
+    "copyLink": "نسخ الرابط",
+    "copied": "تم النسخ!",
+    "shareLink": "مشاركة الرابط",
+    "shared": "تمت المشاركة!",
+    "shareText": "ستفتح هذه الرسالة في",
+    "warningDoNotClose": "لا تغلق هذه الصفحة بعد.",
+    "warningMessage": "هذا المفتاح تم إنشاؤه في متصفحك. ليس لدينا نسخة منه. إذا فقدت هذه الصورة أو النص، فإن رسالتك ستضيع للأبد.",
+    "createNew": "إنشاء رسالة جديدة"
+  },
+  "decrypting": {
+    "vaultSealed": "الخزنة مغلقة",
+    "accessGranted": "تم منح الوصول",
+    "decrypting": "جارٍ فك التشفير...",
+    "decryptionSuccessful": "نجح فك التشفير",
+    "decryptionFailed": "فشل فك التشفير",
+    "initializing": "جارٍ التهيئة...",
+    "revealMessage": "إظهار الرسالة",
+    "copyText": "نسخ النص",
+    "copied": "تم النسخ!",
+    "target": "الهدف",
+    "createYourOwn": "أنشئ رسالتك الخاصة",
+    "invalidUrl": "تنسيق رابط البيانات المشفرة غير صالح"
+  },
+  "vaultLocked": {
+    "unlocks": "يفتح في",
+    "years": "سنوات",
+    "days": "أيام",
+    "hours": "ساعات",
+    "minutes": "دقائق",
+    "seconds": "ثواني",
+    "lockedMessage": "هذه الرسالة مقفلة بالتشفير. لا يمكن للخادم فك تشفيرها حتى يتم الوصول إلى الوقت المستهدف. يُرجى العودة لاحقاً.",
+    "tryUnlock": "حاول الفتح الآن",
+    "addToCalendar": "إضافة إلى التقويم",
+    "calendarTitle": "فتح رسالة TellYouLater",
+    "calendarDetails": "ستكون رسالتك المقفلة بالوقت متاحة في"
+  },
+  "customTimeSelector": {
+    "year": "السنة",
+    "month": "الشهر",
+    "day": "اليوم",
+    "time": "الوقت",
+    "newYearsEve": "ليلة رأس السنة",
+    "midnight": "منتصف الليل",
+    "noon": "الظهر"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — فتح الرسالة",
+    "titleCreate": "TellYouLater — رسائل مقفلة بالوقت"
+  },
+  "common": {
+    "error": "حدث خطأ"
+  }
+}

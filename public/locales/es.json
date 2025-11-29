@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Escribir",
+      "lock": "2. Bloquear",
+      "saveKey": "3. Guardar Clave"
+    },
+    "placeholder": "Escribe tu mensaje secreto aquí...",
+    "lockDuration": "Duración del Bloqueo",
+    "presets": "Presets",
+    "custom": "Fecha",
+    "timeOptions": {
+      "1h": "1 Hora",
+      "1d": "1 Día",
+      "1w": "1 Semana",
+      "1m": "1 Mes",
+      "1y": "1 Año",
+      "5y": "5 Años",
+      "10y": "10 Años"
+    },
+    "unlockableOn": "El mensaje se desbloqueará el",
+    "encryptButton": "Cifrar mensaje",
+    "encrypting": "Cifrando..."
+  },
+  "payloadGenerated": {
+    "title": "Mensaje Bloqueado",
+    "unlockDate": "Fecha de Desbloqueo",
+    "encryption": "Cifrado",
+    "sealedLink": "Enlace Sellado",
+    "containsEncrypted": "(Contiene Mensaje Cifrado)",
+    "copyLink": "Copiar Enlace",
+    "copied": "¡Copiado!",
+    "shareLink": "Compartir Enlace",
+    "shared": "¡Compartido!",
+    "shareText": "Este mensaje se desbloqueará el",
+    "warningDoNotClose": "No cierres esta pestaña todavía.",
+    "warningMessage": "Esta clave se genera en tu navegador. No tenemos una copia. Si pierdes esta imagen o texto, tu mensaje se perderá para siempre.",
+    "createNew": "Crear Nuevo Mensaje"
+  },
+  "decrypting": {
+    "vaultSealed": "Bóveda Sellada",
+    "accessGranted": "Acceso Concedido",
+    "decrypting": "Descifrando...",
+    "decryptionSuccessful": "Descifrado Exitoso",
+    "decryptionFailed": "Descifrado Fallido",
+    "initializing": "Inicializando...",
+    "revealMessage": "Revelar Mensaje",
+    "copyText": "Copiar Texto",
+    "copied": "¡Copiado!",
+    "target": "Objetivo",
+    "createYourOwn": "Crea tu propio mensaje",
+    "invalidUrl": "Formato de URL de carga cifrada inválido"
+  },
+  "vaultLocked": {
+    "unlocks": "Se desbloquea",
+    "years": "Años",
+    "days": "Días",
+    "hours": "Hrs",
+    "minutes": "Min",
+    "seconds": "Seg",
+    "lockedMessage": "Este mensaje está bloqueado criptográficamente. El servidor no puede descifrarlo hasta que se alcance la hora objetivo. Por favor, regresa más tarde.",
+    "tryUnlock": "Intentar Desbloquear Ahora",
+    "addToCalendar": "Añadir al Calendario",
+    "calendarTitle": "Desbloqueo de Mensaje TellYouLater",
+    "calendarDetails": "Tu mensaje bloqueado por tiempo estará disponible el"
+  },
+  "customTimeSelector": {
+    "year": "Año",
+    "month": "Mes",
+    "day": "Día",
+    "time": "Hora",
+    "newYearsEve": "Nochevieja",
+    "midnight": "Medianoche",
+    "noon": "Mediodía"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Desbloquear Mensaje",
+    "titleCreate": "TellYouLater — Mensajes Bloqueados por Tiempo"
+  },
+  "common": {
+    "error": "Ocurrió un error"
+  }
+}

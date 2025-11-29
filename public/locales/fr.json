@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. Écrire",
+      "lock": "2. Verrouiller",
+      "saveKey": "3. Sauvegarder la clé"
+    },
+    "placeholder": "Tapez votre message secret ici...",
+    "lockDuration": "Durée du verrouillage",
+    "presets": "Préréglages",
+    "custom": "Date",
+    "timeOptions": {
+      "1h": "1 Heure",
+      "1d": "1 Jour",
+      "1w": "1 Semaine",
+      "1m": "1 Mois",
+      "1y": "1 An",
+      "5y": "5 Ans",
+      "10y": "10 Ans"
+    },
+    "unlockableOn": "Le message sera déverrouillable le",
+    "encryptButton": "Chiffrer le message",
+    "encrypting": "Chiffrement en cours..."
+  },
+  "payloadGenerated": {
+    "title": "Message verrouillé",
+    "unlockDate": "Date de déverrouillage",
+    "encryption": "Chiffrement",
+    "sealedLink": "Lien scellé",
+    "containsEncrypted": "(Contient un message chiffré)",
+    "copyLink": "Copier le lien",
+    "copied": "Copié !",
+    "shareLink": "Partager le lien",
+    "shared": "Partagé !",
+    "shareText": "Ce message sera déverrouillé le",
+    "warningDoNotClose": "Ne fermez pas encore cet onglet.",
+    "warningMessage": "Cette clé est générée dans votre navigateur. Nous n'en avons pas de copie. Si vous perdez cette image ou ce texte, votre message sera perdu à jamais.",
+    "createNew": "Créer un nouveau message"
+  },
+  "decrypting": {
+    "vaultSealed": "Coffre scellé",
+    "accessGranted": "Accès accordé",
+    "decrypting": "Déchiffrement en cours...",
+    "decryptionSuccessful": "Déchiffrement réussi",
+    "decryptionFailed": "Échec du déchiffrement",
+    "initializing": "Initialisation...",
+    "revealMessage": "Révéler le message",
+    "copyText": "Copier le texte",
+    "copied": "Copié !",
+    "target": "Cible",
+    "createYourOwn": "Créez votre propre message",
+    "invalidUrl": "Format d'URL de charge chiffrée invalide"
+  },
+  "vaultLocked": {
+    "unlocks": "Se déverrouille",
+    "years": "Ans",
+    "days": "Jours",
+    "hours": "Hrs",
+    "minutes": "Min",
+    "seconds": "Sec",
+    "lockedMessage": "Ce message est verrouillé cryptographiquement. Le serveur ne peut pas le déchiffrer avant que l'heure cible ne soit atteinte. Veuillez revenir plus tard.",
+    "tryUnlock": "Essayer de déverrouiller maintenant",
+    "addToCalendar": "Ajouter au calendrier",
+    "calendarTitle": "Déverrouillage du message TellYouLater",
+    "calendarDetails": "Votre message verrouillé dans le temps sera disponible le"
+  },
+  "customTimeSelector": {
+    "year": "Année",
+    "month": "Mois",
+    "day": "Jour",
+    "time": "Heure",
+    "newYearsEve": "Réveillon du Nouvel An",
+    "midnight": "Minuit",
+    "noon": "Midi"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — Déverrouiller le message",
+    "titleCreate": "TellYouLater — Messages verrouillés dans le temps"
+  },
+  "common": {
+    "error": "Une erreur s'est produite"
+  }
+}

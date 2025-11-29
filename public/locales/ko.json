@@ -1,0 +1,83 @@
+{
+  "createMessage": {
+    "steps": {
+      "write": "1. 작성",
+      "lock": "2. 잠금",
+      "saveKey": "3. 키 저장"
+    },
+    "placeholder": "여기에 비밀 메시지를 입력하세요...",
+    "lockDuration": "잠금 기간",
+    "presets": "사전 설정",
+    "custom": "날짜",
+    "timeOptions": {
+      "1h": "1시간",
+      "1d": "1일",
+      "1w": "1주",
+      "1m": "1개월",
+      "1y": "1년",
+      "5y": "5년",
+      "10y": "10년"
+    },
+    "unlockableOn": "메시지 잠금 해제 일시",
+    "encryptButton": "메시지 암호화",
+    "encrypting": "암호화 중..."
+  },
+  "payloadGenerated": {
+    "title": "메시지가 잠겼습니다",
+    "unlockDate": "잠금 해제 날짜",
+    "encryption": "암호화",
+    "sealedLink": "봉인된 링크",
+    "containsEncrypted": "(암호화된 메시지 포함)",
+    "copyLink": "링크 복사",
+    "copied": "복사됨!",
+    "shareLink": "링크 공유",
+    "shared": "공유됨!",
+    "shareText": "이 메시지는 다음 날짜에 잠금 해제됩니다",
+    "warningDoNotClose": "아직 이 탭을 닫지 마세요.",
+    "warningMessage": "이 키는 브라우저에서 생성됩니다. 저희는 복사본을 보관하지 않습니다. 이 이미지나 텍스트를 잃어버리면 메시지를 영원히 복구할 수 없습니다.",
+    "createNew": "새 메시지 만들기"
+  },
+  "decrypting": {
+    "vaultSealed": "금고 봉인됨",
+    "accessGranted": "접근 허용됨",
+    "decrypting": "복호화 중...",
+    "decryptionSuccessful": "복호화 성공",
+    "decryptionFailed": "복호화 실패",
+    "initializing": "초기화 중...",
+    "revealMessage": "메시지 표시",
+    "copyText": "텍스트 복사",
+    "copied": "복사됨!",
+    "target": "대상",
+    "createYourOwn": "나만의 메시지 만들기",
+    "invalidUrl": "유효하지 않은 암호화된 페이로드 URL 형식"
+  },
+  "vaultLocked": {
+    "unlocks": "잠금 해제까지",
+    "years": "년",
+    "days": "일",
+    "hours": "시간",
+    "minutes": "분",
+    "seconds": "초",
+    "lockedMessage": "이 메시지는 암호학적으로 잠겨 있습니다. 대상 시간에 도달할 때까지 서버는 이를 복호화할 수 없습니다. 나중에 다시 방문해 주세요.",
+    "tryUnlock": "지금 잠금 해제 시도",
+    "addToCalendar": "캘린더에 추가",
+    "calendarTitle": "TellYouLater 메시지 잠금 해제",
+    "calendarDetails": "시간 잠금 메시지가 다음 날짜에 사용 가능합니다"
+  },
+  "customTimeSelector": {
+    "year": "년",
+    "month": "월",
+    "day": "일",
+    "time": "시간",
+    "newYearsEve": "새해 전야",
+    "midnight": "자정",
+    "noon": "정오"
+  },
+  "app": {
+    "titleUnlock": "TellYouLater — 메시지 잠금 해제",
+    "titleCreate": "TellYouLater — 시간 잠금 메시지"
+  },
+  "common": {
+    "error": "오류가 발생했습니다"
+  }
+}
