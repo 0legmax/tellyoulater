@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Le message sera déverrouillable le",
     "encryptButton": "Chiffrer le message",
-    "encrypting": "Chiffrement en cours..."
+    "encrypting": "Chiffrement en cours...",
+    "modeText": "Texte",
+    "modeImage": "Image",
+    "uploadImage": "Appuyez pour télécharger une image"
   },
   "payloadGenerated": {
     "title": "Message verrouillé",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Échec du déchiffrement",
     "initializing": "Initialisation...",
     "revealMessage": "Révéler le message",
+    "revealImage": "Révéler l'image",
     "copyText": "Copier le texte",
+    "saveImage": "Enregistrer l'image",
     "copied": "Copié !",
     "target": "Cible",
     "createYourOwn": "Créez votre propre message",

@@ -1,9 +1,12 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import CustomTimeSelector from './CustomTimeSelector'
-import { encryptMessage, generatePayloadUrl } from '../utils/encryption'
+import { encryptMessage, generatePayloadUrl, CONTENT_TYPE_TEXT, CONTENT_TYPE_IMAGE } from '../utils/encryption'
+import { compressImage } from '../utils/compressImage'
 import { addYears, addDays, addHours } from 'date-fns/fp'
 import { setHours, setMinutes, setSeconds, setMilliseconds } from 'date-fns'
+
+type InputMode = 'text' | 'image'
 
 type Duration = '1h' | '1d' | '1w' | '1m' | '1y' | '5y' | '10y' | 'custom'
 
@@ -58,6 +61,10 @@ interface CreateMessageProps {
 function CreateMessage({ onEncrypt }: CreateMessageProps) {
   const { t } = useTranslation()
   const [message, setMessage] = useState('')
+  const [inputMode, setInputMode] = useState<InputMode>('text')
+  const [imageFile, setImageFile] = useState<File | null>(null)
+  const [imagePreview, setImagePreview] = useState<string | null>(null)
+  const fileInputRef = useRef<HTMLInputElement>(null)
   const [selectedDuration, setSelectedDuration] = useState<Duration>('1y')
   const [activeStep, setActiveStep] = useState<1 | 2 | 3>(1)
   // Stable base date set once on component mount
@@ -75,7 +82,7 @@ function CreateMessage({ onEncrypt }: CreateMessageProps) {
   // Add beforeunload event listener to warn user about unsaved message
   useEffect(() => {
     const handleBeforeUnload = (e: BeforeUnloadEvent) => {
-      if (message.trim() && !isEncrypting) {
+      if ((message.trim() || imageFile) && !isEncrypting) {
         e.preventDefault()
         e.returnValue = '' // Required for Chrome
       }
@@ -83,37 +90,65 @@ function CreateMessage({ onEncrypt }: CreateMessageProps) {
 
     window.addEventListener('beforeunload', handleBeforeUnload)
     return () => window.removeEventListener('beforeunload', handleBeforeUnload)
-  }, [message, isEncrypting])
+  }, [message, imageFile, isEncrypting])
+
+  const handleImageSelect = (file: File) => {
+    setImageFile(file)
+    const url = URL.createObjectURL(file)
+    setImagePreview(url)
+  }
+
+  const handleRemoveImage = () => {
+    setImageFile(null)
+    if (imagePreview) URL.revokeObjectURL(imagePreview)
+    setImagePreview(null)
+    if (fileInputRef.current) fileInputRef.current.value = ''
+  }
+
+  const handleModeSwitch = (mode: InputMode) => {
+    setInputMode(mode)
+    setEncryptionError(null)
+  }
+
+  const canEncrypt = inputMode === 'text' ? message.trim().length > 0 : imageFile !== null
 
   const handleEncrypt = async () => {
-    if (message.trim()) {
-      setActiveStep(2)
-      setIsEncrypting(true)
-      setEncryptionError(null)
+    if (!canEncrypt) return
 
-      try {
-        // Calculate the unlock date
-        const unlockDateTime = selectedDuration === 'custom'
-          ? customDate
-          : new Date(unlockDate)
+    setActiveStep(2)
+    setIsEncrypting(true)
+    setEncryptionError(null)
 
-        // Encrypt the message using tlock-js
-        const ciphertext = await encryptMessage(message, unlockDateTime)
+    try {
+      // Calculate the unlock date
+      const unlockDateTime = selectedDuration === 'custom'
+        ? customDate
+        : new Date(unlockDate)
 
-        // Generate the payload URL
-        const payloadUrl = generatePayloadUrl(ciphertext)
+      let ciphertext: string
 
-        // Transition to payload page
-        setTimeout(() => {
-          onEncrypt(payloadUrl, formattedDate)
-        }, 300)
-      } catch (error) {
-        console.error('Encryption failed:', error)
-        setEncryptionError(error instanceof Error ? error.message : 'Encryption failed')
-        setActiveStep(1)
-      } finally {
-        setIsEncrypting(false)
+      if (inputMode === 'image' && imageFile) {
+        // Compress and encrypt image
+        const compressedBuffer = await compressImage(imageFile)
+        ciphertext = await encryptMessage(compressedBuffer, unlockDateTime, CONTENT_TYPE_IMAGE)
+      } else {
+        // Encrypt text
+        ciphertext = await encryptMessage(message, unlockDateTime, CONTENT_TYPE_TEXT)
       }
+
+      // Generate the payload URL
+      const payloadUrl = generatePayloadUrl(ciphertext)
+
+      // Transition to payload page
+      setTimeout(() => {
+        onEncrypt(payloadUrl, formattedDate)
+      }, 300)
+    } catch (error) {
+      console.error('Encryption failed:', error)
+      setEncryptionError(error instanceof Error ? error.message : 'Encryption failed')
+      setActiveStep(1)
+    } finally {
+      setIsEncrypting(false)
     }
   }
 
@@ -151,18 +186,91 @@ function CreateMessage({ onEncrypt }: CreateMessageProps) {
       {/* Main Card */}
       <div className="bg-[var(--color-vault-surface)] rounded-3xl border border-[var(--color-vault-border)] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
 
+        {/* Mode Toggle */}
+        <div className="flex justify-center p-3 pb-0">
+          <div className="flex bg-[var(--color-vault-bg)] rounded-full p-1 border border-[var(--color-vault-border)]">
+            <button
+              onClick={() => handleModeSwitch('text')}
+              className={`
+                px-5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 flex items-center gap-1.5
+                ${inputMode === 'text'
+                  ? 'bg-[var(--color-vault-primary)] text-white shadow-[0_2px_8px_rgba(99,102,241,0.4)]'
+                  : 'text-[var(--color-vault-text-muted)] hover:text-[var(--color-vault-text-main)]'
+                }
+              `}
+            >
+              <i className="fas fa-pen text-[0.65rem]"></i>
+              {t('createMessage.modeText')}
+            </button>
+            <button
+              onClick={() => handleModeSwitch('image')}
+              className={`
+                px-5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 flex items-center gap-1.5
+                ${inputMode === 'image'
+                  ? 'bg-[var(--color-vault-primary)] text-white shadow-[0_2px_8px_rgba(99,102,241,0.4)]'
+                  : 'text-[var(--color-vault-text-muted)] hover:text-[var(--color-vault-text-main)]'
+                }
+              `}
+            >
+              <i className="fas fa-image text-[0.65rem]"></i>
+              {t('createMessage.modeImage')}
+            </button>
+          </div>
+        </div>
+
         {/* Message Input Area */}
         <div className="p-4 sm:p-6">
-          <textarea
-            value={message}
-            onChange={(e) => setMessage(e.target.value)}
-            placeholder={t('createMessage.placeholder')}
-            className={`
-              w-full h-[150px] bg-transparent border-none outline-none resize-none
-              text-[var(--color-vault-text-main)] text-base sm:text-lg font-mono
-              placeholder:text-slate-600
-            `}
-          />
+          {inputMode === 'text' ? (
+            <textarea
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+              placeholder={t('createMessage.placeholder')}
+              className={`
+                w-full h-[150px] bg-transparent border-none outline-none resize-none
+                text-[var(--color-vault-text-main)] text-base sm:text-lg font-mono
+                placeholder:text-slate-600
+              `}
+            />
+          ) : (
+            <div className="h-[150px] flex items-center justify-center">
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="image/*"
+                capture="environment"
+                className="hidden"
+                onChange={(e) => {
+                  const file = e.target.files?.[0]
+                  if (file) handleImageSelect(file)
+                }}
+              />
+              {imagePreview ? (
+                <div className="relative w-full h-full flex items-center justify-center">
+                  <img
+                    src={imagePreview}
+                    alt="Preview"
+                    className="max-h-full max-w-full rounded-lg object-contain"
+                  />
+                  <button
+                    onClick={handleRemoveImage}
+                    className="absolute top-1 right-1 w-7 h-7 rounded-full bg-red-500/80 text-white flex items-center justify-center text-xs hover:bg-red-500 transition-colors"
+                  >
+                    <i className="fas fa-times"></i>
+                  </button>
+                </div>
+              ) : (
+                <button
+                  onClick={() => fileInputRef.current?.click()}
+                  className="flex flex-col items-center gap-3 text-[var(--color-vault-text-muted)] hover:text-[var(--color-vault-primary)] transition-colors cursor-pointer"
+                >
+                  <div className="w-16 h-16 rounded-2xl border-2 border-dashed border-current flex items-center justify-center text-2xl">
+                    <i className="fas fa-camera"></i>
+                  </div>
+                  <span className="text-sm">{t('createMessage.uploadImage')}</span>
+                </button>
+              )}
+            </div>
+          )}
         </div>
 
         {/* Time Selection Section */}
@@ -246,7 +354,7 @@ function CreateMessage({ onEncrypt }: CreateMessageProps) {
         {/* Action Button */}
         <button
           onClick={handleEncrypt}
-          disabled={!message.trim() || isEncrypting}
+          disabled={!canEncrypt || isEncrypting}
           className="w-full p-5 bg-[var(--color-vault-text-main)] text-[var(--color-vault-bg)] border-none font-bold text-lg cursor-pointer transition-all hover:bg-white active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {isEncrypting ? (

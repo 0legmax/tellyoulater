@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Сообщение можно будет открыть",
     "encryptButton": "Зашифровать сообщение",
-    "encrypting": "Шифрование..."
+    "encrypting": "Шифрование...",
+    "modeText": "Текст",
+    "modeImage": "Фото",
+    "uploadImage": "Нажмите для загрузки изображения"
   },
   "payloadGenerated": {
     "title": "Сообщение заблокировано",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Ошибка расшифровки",
     "initializing": "Инициализация...",
     "revealMessage": "Показать сообщение",
+    "revealImage": "Показать изображение",
     "copyText": "Скопировать текст",
+    "saveImage": "Сохранить изображение",
     "copied": "Скопировано!",
     "target": "Цель",
     "createYourOwn": "Создайте свое сообщение",

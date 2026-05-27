@@ -20,7 +20,10 @@
     },
     "unlockableOn": "消息将于以下时间解锁",
     "encryptButton": "加密消息",
-    "encrypting": "加密中..."
+    "encrypting": "加密中...",
+    "modeText": "文本",
+    "modeImage": "图片",
+    "uploadImage": "点击上传图片"
   },
   "payloadGenerated": {
     "title": "消息已锁定",
@@ -45,7 +48,9 @@
     "decryptionFailed": "解密失败",
     "initializing": "初始化中...",
     "revealMessage": "显示消息",
+    "revealImage": "显示图片",
     "copyText": "复制文本",
+    "saveImage": "保存图片",
     "copied": "已复制！",
     "target": "目标",
     "createYourOwn": "创建您自己的消息",

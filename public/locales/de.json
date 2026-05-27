@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Nachricht wird entsperrt am",
     "encryptButton": "Nachricht verschlüsseln",
-    "encrypting": "Verschlüssele..."
+    "encrypting": "Verschlüssele...",
+    "modeText": "Text",
+    "modeImage": "Bild",
+    "uploadImage": "Tippen um Bild hochzuladen"
   },
   "payloadGenerated": {
     "title": "Nachricht verschlüsselt",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Entschlüsselung fehlgeschlagen",
     "initializing": "Initialisiere...",
     "revealMessage": "Nachricht anzeigen",
+    "revealImage": "Bild anzeigen",
     "copyText": "Text kopieren",
+    "saveImage": "Bild speichern",
     "copied": "Kopiert!",
     "target": "Ziel",
     "createYourOwn": "Erstellen Sie Ihre eigene Nachricht",

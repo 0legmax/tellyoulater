@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Message will be unlockable on",
     "encryptButton": "Encrypt Message",
-    "encrypting": "Encrypting..."
+    "encrypting": "Encrypting...",
+    "modeText": "Text",
+    "modeImage": "Image",
+    "uploadImage": "Tap to upload image"
   },
   "payloadGenerated": {
     "title": "Message Locked",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Decryption Failed",
     "initializing": "Initializing...",
     "revealMessage": "Reveal Message",
+    "revealImage": "Reveal Image",
     "copyText": "Copy Text",
+    "saveImage": "Save Image",
     "copied": "Copied!",
     "target": "Target",
     "createYourOwn": "Create your own message",

@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Il messaggio sarà sbloccabile il",
     "encryptButton": "Cripta messaggio",
-    "encrypting": "Crittografia in corso..."
+    "encrypting": "Crittografia in corso...",
+    "modeText": "Testo",
+    "modeImage": "Immagine",
+    "uploadImage": "Tocca per caricare un'immagine"
   },
   "payloadGenerated": {
     "title": "Messaggio Bloccato",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Decrittazione Fallita",
     "initializing": "Inizializzazione...",
     "revealMessage": "Rivela Messaggio",
+    "revealImage": "Rivela Immagine",
     "copyText": "Copia Testo",
+    "saveImage": "Salva Immagine",
     "copied": "Copiato!",
     "target": "Obiettivo",
     "createYourOwn": "Crea il tuo messaggio",

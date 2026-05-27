@@ -20,7 +20,10 @@
     },
     "unlockableOn": "메시지 잠금 해제 일시",
     "encryptButton": "메시지 암호화",
-    "encrypting": "암호화 중..."
+    "encrypting": "암호화 중...",
+    "modeText": "텍스트",
+    "modeImage": "이미지",
+    "uploadImage": "탭하여 이미지 업로드"
   },
   "payloadGenerated": {
     "title": "메시지가 잠겼습니다",
@@ -45,7 +48,9 @@
     "decryptionFailed": "복호화 실패",
     "initializing": "초기화 중...",
     "revealMessage": "메시지 표시",
+    "revealImage": "이미지 표시",
     "copyText": "텍스트 복사",
+    "saveImage": "이미지 저장",
     "copied": "복사됨!",
     "target": "대상",
     "createYourOwn": "나만의 메시지 만들기",
