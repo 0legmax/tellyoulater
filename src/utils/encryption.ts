@@ -91,9 +91,14 @@ export async function decryptMessage(ciphertext: string, onProgress?: ProgressCa
     }
 }
 
+// Content type prefixes: first byte of plaintext indicates the type
+export const CONTENT_TYPE_TEXT = 0x00
+export const CONTENT_TYPE_IMAGE = 0x01
+
 export async function encryptMessage(
-    plaintext: string,
-    unlockDate: Date
+    plaintext: string | Buffer,
+    unlockDate: Date,
+    contentType: number = CONTENT_TYPE_TEXT
 ): Promise<string> {
     const client = quicknet()
 
@@ -103,10 +108,14 @@ export async function encryptMessage(
     // Calculate the round number for the desired decryption time
     const roundNumber = roundAt(unlockDate.getTime(), chainInfo)
 
+    // Prepend content type byte
+    const dataBuffer = typeof plaintext === 'string' ? Buffer.from(plaintext) : plaintext
+    const prefixed = Buffer.concat([Buffer.from([contentType]), dataBuffer])
+
     // Encrypt the message
     const ciphertext = await encryptData(
         roundNumber,
-        Buffer.from(plaintext),
+        prefixed,
         chainInfo
     )
 

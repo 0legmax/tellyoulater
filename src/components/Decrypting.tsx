@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { decryptMessage } from '../utils/encryption'
+import { decryptMessage, CONTENT_TYPE_IMAGE } from '../utils/encryption'
 import { TooEarlyError } from '../utils/timelockDecrypt'
 import VaultLocked from './VaultLocked'
 import { Buffer } from 'buffer'
@@ -12,6 +12,7 @@ interface DecryptingProps {
 const Decrypting = ({ unlockDate }: DecryptingProps) => {
   const { t } = useTranslation()
   const [decryptedMessage, setDecryptedMessage] = useState<string | null>(null)
+  const [decryptedImageUrl, setDecryptedImageUrl] = useState<string | null>(null)
   const [encryptedHex, setEncryptedHex] = useState<string>('')
   const [error, setError] = useState<string | null>(null)
   const [tooEarly, setTooEarly] = useState<Date | null>(null)
@@ -56,11 +57,23 @@ const Decrypting = ({ unlockDate }: DecryptingProps) => {
 
       if (!isMounted()) return
 
-      const decryptedText = Buffer.from(decryptedBuffer).toString('utf-8')
+      // First byte is content type prefix
+      const contentType = decryptedBuffer[0]
+      const payload = decryptedBuffer.slice(1)
+
+      if (contentType === CONTENT_TYPE_IMAGE) {
+        // Image: create a blob URL from the JPEG bytes
+        const blob = new Blob([payload], { type: 'image/jpeg' })
+        const url = URL.createObjectURL(blob)
+        setDecryptedImageUrl(url)
+        setDecryptedMessage('[image]')
+      } else {
+        // Text (default, including legacy messages without prefix)
+        setDecryptedMessage(Buffer.from(payload).toString('utf-8'))
+      }
 
       // Trigger transition state
       setIsTransitioning(true)
-      setDecryptedMessage(decryptedText)
 
       // Wait for transition animation before showing unlocked view
       setTimeout(() => {
@@ -94,6 +107,27 @@ const Decrypting = ({ unlockDate }: DecryptingProps) => {
   }
 
   const handleCopy = async () => {
+    if (decryptedImageUrl) {
+      // For images, copy the image to clipboard if supported
+      try {
+        const response = await fetch(decryptedImageUrl)
+        const blob = await response.blob()
+        await navigator.clipboard.write([
+          new ClipboardItem({ [blob.type]: blob })
+        ])
+        setCopySuccess(true)
+        setTimeout(() => setCopySuccess(false), 2000)
+      } catch {
+        // Fallback: download the image
+        const a = document.createElement('a')
+        a.href = decryptedImageUrl
+        a.download = 'decrypted-image.jpg'
+        a.click()
+        setCopySuccess(true)
+        setTimeout(() => setCopySuccess(false), 2000)
+      }
+      return
+    }
     if (!decryptedMessage) return
     try {
       await navigator.clipboard.writeText(decryptedMessage)
@@ -109,6 +143,7 @@ const Decrypting = ({ unlockDate }: DecryptingProps) => {
     setTooEarly(null)
     setError(null)
     setDecryptedMessage(null)
+    setDecryptedImageUrl(null)
     setIsTransitioning(false)
     setShowUnlocked(false)
     setIsRevealed(false)
@@ -197,35 +232,54 @@ const Decrypting = ({ unlockDate }: DecryptingProps) => {
               )}
             </div>
 
-            {/* Encrypted/Decrypted text box - only shown when NOT too early */}
+            {/* Encrypted/Decrypted content box - only shown when NOT too early */}
             <div className="relative text-start">
-              {/* The Text Box Container with Copy Button */}
+              {/* The Content Box Container with Copy Button */}
               <div className="bg-[#0B1120] border border-[var(--color-vault-border)] rounded-xl p-4 transition-all duration-700 flex flex-col gap-2.5">
-                {/* The Text Area */}
-                <div
-                  className={`
-                  text-slate-200 font-mono text-base leading-relaxed 
-                  h-[200px] overflow-y-auto whitespace-pre-wrap break-all
-                  transition-all duration-700
-                  scrollbar-custom
-                  ${showUnlocked && decryptedMessage
-                      ? (isRevealed ? 'blur-none select-text' : 'blur-[5px] select-none')
-                      : 'blur-[5px] select-none text-xs text-slate-500'
-                    }
-                `}
-                >
-                  {showUnlocked && decryptedMessage ? decryptedMessage : encryptedHex}
-                </div>
+                {/* The Content Area */}
+                {showUnlocked && decryptedImageUrl ? (
+                  // Image content
+                  <div
+                    className={`
+                      h-[200px] overflow-hidden flex items-center justify-center
+                      transition-all duration-700
+                      ${isRevealed ? 'blur-none' : 'blur-[20px]'}
+                    `}
+                  >
+                    <img
+                      src={decryptedImageUrl}
+                      alt="Decrypted"
+                      className="max-h-full max-w-full rounded-lg object-contain"
+                      draggable={isRevealed}
+                    />
+                  </div>
+                ) : (
+                  // Text content (or encrypted hex)
+                  <div
+                    className={`
+                    text-slate-200 font-mono text-base leading-relaxed 
+                    h-[200px] overflow-y-auto whitespace-pre-wrap break-all
+                    transition-all duration-700
+                    scrollbar-custom
+                    ${showUnlocked && decryptedMessage
+                        ? (isRevealed ? 'blur-none select-text' : 'blur-[5px] select-none')
+                        : 'blur-[5px] select-none text-xs text-slate-500'
+                      }
+                  `}
+                  >
+                    {showUnlocked && decryptedMessage ? decryptedMessage : encryptedHex}
+                  </div>
+                )}
 
-                {/* Copy Button inside the box - always reserve space */}
+                {/* Copy/Download Button inside the box - always reserve space */}
                 <div className="min-h-[34px] flex justify-end">
                   {showUnlocked && decryptedMessage && isRevealed && (
                     <button
                       onClick={handleCopy}
                       className="bg-[var(--color-vault-primary)]/10 text-[var(--color-vault-primary)] border border-[var(--color-vault-primary)] px-4 py-2 rounded-md text-xs font-semibold transition-all hover:bg-[var(--color-vault-primary)] hover:text-white animate-fade-in"
                     >
-                      <i className={`${copySuccess ? 'fas fa-check' : 'far fa-copy'} me-1.5`}></i>
-                      {copySuccess ? t('decrypting.copied') : t('decrypting.copyText')}
+                      <i className={`${copySuccess ? 'fas fa-check' : decryptedImageUrl ? 'fas fa-download' : 'far fa-copy'} me-1.5`}></i>
+                      {copySuccess ? t('decrypting.copied') : decryptedImageUrl ? t('decrypting.saveImage') : t('decrypting.copyText')}
                     </button>
                   )}
                 </div>
@@ -237,7 +291,7 @@ const Decrypting = ({ unlockDate }: DecryptingProps) => {
                   onClick={handleReveal}
                   className="liquid-glass-button liquid-glass-button-animated absolute top-[50%] left-[50%] px-6 sm:px-6 py-3.5 font-bold rounded-2xl cursor-pointer z-10 flex items-center gap-2.5 text-sm whitespace-nowrap"
                 >
-                  <i className="far fa-eye"></i> {t('decrypting.revealMessage')}
+                  <i className="far fa-eye"></i> {decryptedImageUrl ? t('decrypting.revealImage') : t('decrypting.revealMessage')}
                 </button>
               )}
             </div>

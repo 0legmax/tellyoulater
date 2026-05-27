@@ -20,7 +20,10 @@
     },
     "unlockableOn": "メッセージは次の日時に開封可能になります",
     "encryptButton": "メッセージを暗号化",
-    "encrypting": "暗号化中..."
+    "encrypting": "暗号化中...",
+    "modeText": "テキスト",
+    "modeImage": "画像",
+    "uploadImage": "タップして画像をアップロード"
   },
   "payloadGenerated": {
     "title": "メッセージをロックしました",
@@ -45,7 +48,9 @@
     "decryptionFailed": "復号化に失敗しました",
     "initializing": "初期化中...",
     "revealMessage": "メッセージを表示",
+    "revealImage": "画像を表示",
     "copyText": "テキストをコピー",
+    "saveImage": "画像を保存",
     "copied": "コピーしました！",
     "target": "目標",
     "createYourOwn": "自分のメッセージを作成",

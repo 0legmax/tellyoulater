@@ -20,7 +20,10 @@
     },
     "unlockableOn": "El mensaje se desbloqueará el",
     "encryptButton": "Cifrar mensaje",
-    "encrypting": "Cifrando..."
+    "encrypting": "Cifrando...",
+    "modeText": "Texto",
+    "modeImage": "Imagen",
+    "uploadImage": "Toca para subir imagen"
   },
   "payloadGenerated": {
     "title": "Mensaje Bloqueado",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Descifrado Fallido",
     "initializing": "Inicializando...",
     "revealMessage": "Revelar Mensaje",
+    "revealImage": "Revelar Imagen",
     "copyText": "Copiar Texto",
+    "saveImage": "Guardar Imagen",
     "copied": "¡Copiado!",
     "target": "Objetivo",
     "createYourOwn": "Crea tu propio mensaje",

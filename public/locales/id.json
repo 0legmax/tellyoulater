@@ -20,7 +20,10 @@
     },
     "unlockableOn": "Pesan akan dapat dibuka pada",
     "encryptButton": "Enkripsi Pesan",
-    "encrypting": "Mengenkripsi..."
+    "encrypting": "Mengenkripsi...",
+    "modeText": "Teks",
+    "modeImage": "Gambar",
+    "uploadImage": "Ketuk untuk unggah gambar"
   },
   "payloadGenerated": {
     "title": "Pesan Terkunci",
@@ -45,7 +48,9 @@
     "decryptionFailed": "Dekripsi Gagal",
     "initializing": "Menginisialisasi...",
     "revealMessage": "Tampilkan Pesan",
+    "revealImage": "Tampilkan Gambar",
     "copyText": "Salin Teks",
+    "saveImage": "Simpan Gambar",
     "copied": "Tersalin!",
     "target": "Target",
     "createYourOwn": "Buat pesan Anda sendiri",

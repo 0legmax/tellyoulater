@@ -20,7 +20,10 @@
     },
     "unlockableOn": "संदेश इस तिथि पर अनलॉक होगा",
     "encryptButton": "संदेश एन्क्रिप्ट करें",
-    "encrypting": "एन्क्रिप्ट हो रहा है..."
+    "encrypting": "एन्क्रिप्ट हो रहा है...",
+    "modeText": "टेक्स्ट",
+    "modeImage": "छवि",
+    "uploadImage": "छवि अपलोड करने के लिए टैप करें"
   },
   "payloadGenerated": {
     "title": "संदेश लॉक हो गया",
@@ -45,7 +48,9 @@
     "decryptionFailed": "डिक्रिप्शन विफल",
     "initializing": "आरंभ हो रहा है...",
     "revealMessage": "संदेश प्रकट करें",
+    "revealImage": "छवि प्रकट करें",
     "copyText": "टेक्स्ट कॉपी करें",
+    "saveImage": "छवि सहेजें",
     "copied": "कॉपी हो गया!",
     "target": "लक्ष्य",
     "createYourOwn": "अपना संदेश बनाएँ",

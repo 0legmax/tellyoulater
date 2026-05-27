@@ -20,7 +20,10 @@
     },
     "unlockableOn": "ستكون الرسالة قابلة للفتح في",
     "encryptButton": "تشفير الرسالة",
-    "encrypting": "جارٍ التشفير..."
+    "encrypting": "جارٍ التشفير...",
+    "modeText": "نص",
+    "modeImage": "صورة",
+    "uploadImage": "انقر لتحميل صورة"
   },
   "payloadGenerated": {
     "title": "الرسالة مقفلة",
@@ -45,7 +48,9 @@
     "decryptionFailed": "فشل فك التشفير",
     "initializing": "جارٍ التهيئة...",
     "revealMessage": "إظهار الرسالة",
+    "revealImage": "إظهار الصورة",
     "copyText": "نسخ النص",
+    "saveImage": "حفظ الصورة",
     "copied": "تم النسخ!",
     "target": "الهدف",
     "createYourOwn": "أنشئ رسالتك الخاصة",
